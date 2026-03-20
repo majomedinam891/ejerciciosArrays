@@ -1,0 +1,13 @@
+<script>
+    let repetidos = [1, 2, 2, 3, 4, 4, 5];
+let unicos = []; 
+
+for (let num of repetidos) {
+    if (!unicos.includes(num)) { 
+        unicos.push(num);
+    }
+}
+
+console.log('Original:', repetidos);
+console.log('Sin duplicados:', unicos);
+</script>

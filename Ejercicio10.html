@@ -1,0 +1,20 @@
+<script>
+    // JSON es para objetos (jeison) los objetos es la idea de algo que puede ser diferente de otros
+    //JavaScript Object Notation significa
+let estudiante1 = { nombre: "Ana", nota: 8 }
+
+let estudiante2 = { nombre: "Majito", nota: 10 }
+
+let estudiante3 = { nombre: "Sofía", nota: 2 }
+
+let arregloEstudiantes = [ estudiante1, estudiante2, estudiante3 ]
+
+for(let estudiante of arregloEstudiantes) {
+    if(estudiante.nota >= 6){
+    console.log(estudiante.nombre + "Aprobó")
+}else{
+    console.log(estudiante.nombre + "No aprobó")
+}
+}
+
+</script>

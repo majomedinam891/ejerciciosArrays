@@ -1,0 +1,16 @@
+<script>
+ let notas = [8, 5, 9, 10, 4];
+let sumaTotal = 0;
+
+for (let nota of notas) {
+    sumaTotal += nota; 
+}
+
+let promedio = sumaTotal / notas.length; 
+
+if (promedio >= 6) { 
+    alert('Promedio: ' + promedio + '. ¡Aprobado!');
+} else {
+    alert('Promedio: ' + promedio + '. Reprobado.');
+}   
+</script>
